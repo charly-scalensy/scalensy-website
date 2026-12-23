@@ -7,7 +7,7 @@
 .proof-strip-grid { display: grid; grid-template-columns: 1fr 1fr 1.7fr; align-items: center; }
 .proof-result { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px 26px; color: #142631; border-right: 1px solid #dfe5e1; text-decoration: none; }
 .proof-result:first-child { padding-left: 0; }
-.proof-result strong { font: 700 clamp(2rem,3.2vw,2.8rem)/1.1 'Sora',sans-serif; letter-spacing: -.055em; white-space: nowrap; }
+.proof-result strong { font: 700 clamp(2rem,3.2vw,2.8rem)/1.1 'Instrument Sans',sans-serif; letter-spacing: -.055em; white-space: nowrap; }
 .proof-result span { font-size: .95rem; line-height: 1.5; }
 .proof-result:focus-visible { outline: 2px solid #142631; outline-offset: 5px; border-radius: 6px; }
 .proof-quote { margin: 0; padding: 0 0 0 30px; }
@@ -51,7 +51,7 @@
 .proof-testimonials .proof-quote { flex: 0 0 auto; width: clamp(265px,24vw,380px); padding: 0; margin: 0; display: block; border: 0; }
 .proof-testimonials .proof-quote blockquote { min-height: 74px; max-width: none; margin: 0 0 12px; }
 .proof-monogram { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #142631; color: #ffd84a; font-weight: 800; flex: 0 0 auto; }
-.testimonials-pause { min-height: 42px; padding: 8px 0; border: 0; background: transparent; color: #405763; font: 600 .875rem/1.4 'Manrope',sans-serif; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.testimonials-pause { min-height: 42px; padding: 8px 0; border: 0; background: transparent; color: #405763; font: 600 .875rem/1.4 'Instrument Sans',sans-serif; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .testimonials-pause:focus-visible { outline: 2px solid #142631; outline-offset: 3px; border-radius: 4px; }
 .testimonials-pause[hidden] { display: none; }
 .testimonials-carousel { margin-bottom: 64px; }
@@ -59,11 +59,11 @@
 .testimonials-carousel .client-testimonial-excerpt { font-size: clamp(1.15rem,1.8vw,1.45rem); }
 .testimonials-carousel .client-testimonial-author { flex-direction: row; align-items: center; gap: 16px; padding: 20px 0 0; border-left: 0; border-top: 1px solid #e0e6e1; }
 .testimonials-carousel .client-testimonial-author img, .testimonial-monogram { width: 64px; height: 64px; }
-.testimonial-monogram { display: grid; place-items: center; flex: 0 0 auto; border-radius: 50%; background: #0b1b26; color: #ffd84a; font: 700 1.3rem/1 'Sora',sans-serif; }
+.testimonial-monogram { display: grid; place-items: center; flex: 0 0 auto; border-radius: 50%; background: #0b1b26; color: #ffd84a; font: 700 1.3rem/1 'Instrument Sans',sans-serif; }
 .testimonials-controls { display: flex; justify-content: flex-end; margin-top: 10px; }
 .partners-band { padding: 24px 0 34px; background: #fff; border-bottom: 1px solid #e2e7e3; }
 .partners-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
-.partners-heading h2 { margin: 0; color: #142631; font: 600 1rem/1.5 'Manrope',sans-serif; letter-spacing: .01em; }
+.partners-heading h2 { margin: 0; color: #142631; font: 600 1rem/1.5 'Instrument Sans',sans-serif; letter-spacing: .01em; }
 .partners-heading .testimonials-pause { color: #64747c; }
 .partners-band .marquee-viewport { border-radius: 14px; }
 .partners-band .marquee-track { animation-duration: 46s; }
@@ -110,7 +110,7 @@
 }
 /* A complete quote stays still while it is read; only the upper proof block uses this carousel. */
 .proof-testimonials { margin-left: 26px; padding: 20px; border: 1px solid #e0e7e1; border-radius: 18px; background: #f5f8f4; touch-action: pan-y; }
-.proof-eyebrow { margin: 0 0 14px; color: #607067; font: 700 .75rem/1.5 'Manrope',sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.proof-eyebrow { margin: 0 0 14px; color: #607067; font: 700 .75rem/1.5 'Instrument Sans',sans-serif; letter-spacing: .1em; text-transform: uppercase; }
 .proof-slider { display: grid; gap: 24px; min-width: 0; }
 .proof-testimonials .proof-quote { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; }
 .proof-testimonials .proof-quote blockquote { min-height: 0; max-width: none; margin: 0; font-size: 1.05rem; line-height: 1.6; font-weight: 600; text-wrap: pretty; }
@@ -124,7 +124,7 @@
 .proof-testimonials.is-enhanced .proof-quote.is-active { opacity: 1; visibility: visible; pointer-events: auto; }
 .proof-navigation { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; margin-top: 16px; border-top: 1px solid #dfe6df; }
 .proof-navigation[hidden], .proof-buttons svg[hidden] { display: none; }
-.proof-position { font: 600 .875rem/1.5 'Manrope',sans-serif; font-variant-numeric: tabular-nums; color: #62736a; }
+.proof-position { font: 600 .875rem/1.5 'Instrument Sans',sans-serif; font-variant-numeric: tabular-nums; color: #62736a; }
 .proof-buttons { display: flex; align-items: center; gap: 6px; }
 .proof-buttons button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #d8e1d8; border-radius: 50%; background: #fff; color: #142631; cursor: pointer; transition: background .2s ease, border-color .2s ease; }
 .proof-buttons button:hover { background: #e7eee5; border-color: #aebdaf; }
@@ -144,7 +144,7 @@
 #preuves .proof-short img { flex: 0 0 36px; width: 36px; height: 36px; }
 #preuves .proof-short figcaption strong, #preuves .proof-short figcaption span span { font-size: .875rem; line-height: 1.5; }
 #temoignages { width: 100%; max-width: 860px; margin: 0 auto 64px; padding: 0; border: 0; border-radius: 0; background: transparent; }
-.detail-testimonial-heading { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #5d707a; font: 700 .8rem/1.6 'Manrope',sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.detail-testimonial-heading { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #5d707a; font: 700 .8rem/1.6 'Instrument Sans',sans-serif; letter-spacing: .06em; text-transform: uppercase; }
 .detail-testimonial-heading::before { content: ''; flex: 0 0 24px; height: 3px; background: #ffd84a; }
 .proof-card { padding: 32px; border: 1px solid #dfe5df; border-radius: 22px; background: #fff; }
 #temoignages .proof-quote { gap: 26px; }
@@ -171,12 +171,12 @@
 /* All three clients stay visible as selectors beside the results; short quotes fade in place. */
 #preuves .proof-summary { min-width: 0; margin: 0 0 0 24px; padding: 0; border: 0; border-radius: 0; background: transparent; }
 .proof-summary-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
-.proof-summary-heading > span:first-child { color: #607067; font: 700 .75rem/1.5 'Manrope',sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.proof-summary-heading > span:first-child { color: #607067; font: 700 .75rem/1.5 'Instrument Sans',sans-serif; letter-spacing: .06em; text-transform: uppercase; }
 #preuves .proof-summary .proof-quote { gap: 12px; }
 #preuves .proof-summary .proof-quote blockquote { font-size: 1rem; line-height: 1.55; font-weight: 600; }
 #preuves .proof-summary .proof-navigation { margin-top: 12px; padding-top: 0; border: 0; }
 .proof-people { display: flex; align-items: center; gap: 6px; min-width: 0; }
-.proof-people button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 72px; min-height: 68px; padding: 6px 4px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: #526772; font: 600 .75rem/1.4 'Manrope',sans-serif; cursor: pointer; }
+.proof-people button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 72px; min-height: 68px; padding: 6px 4px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: #526772; font: 600 .75rem/1.4 'Instrument Sans',sans-serif; cursor: pointer; }
 .proof-people button img { display: block; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
 .proof-people button[aria-pressed="true"] { background: #edf3ea; border-color: #b9cbb9; color: #142631; }
 .proof-people button:hover { background: #f3f6f1; }

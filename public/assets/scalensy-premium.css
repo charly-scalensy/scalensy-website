@@ -1,11 +1,14 @@
 /* Look premium : moins de jaune, moins de cadres, plus d'espace. Chargé en dernier. */
 
+/* Le nom d'Othello garde la police de sa version en bandeau. */
+#resultats .case-client-logo span { font-family:'Sora',sans-serif; }
+
 /* Titres plus légers et plus grands. */
 body h1, body h2, body h3, body h4, body .offer-price.offer-price, body .button.button { font-weight:600!important; }
-main .section-title.section-title.section-title, main .compact-head .section-title.section-title.section-title, main .case-head .section-title.section-title.section-title { font-size:clamp(2rem,4.4vw,3.5rem); line-height:1.1; letter-spacing:-.04em; }
+main .section-title.section-title.section-title, main .compact-head .section-title.section-title.section-title, main .case-head .section-title.section-title.section-title { font-size:clamp(2rem,4.4vw,3.5rem); line-height:1.1; letter-spacing:-.035em; }
 .section.section { padding-block:clamp(72px,10vw,136px); }
 .section.service-overview.service-overview { padding-block:clamp(64px,8vw,112px); }
-main .kicker.kicker, #reservation .booking-copy .kicker.kicker { margin-bottom:16px; color:#5d707a; font:500 1rem/1.5 'Manrope',sans-serif; letter-spacing:0; text-transform:none; }
+main .kicker.kicker, #reservation .booking-copy .kicker.kicker { margin-bottom:16px; color:#5d707a; font:500 1rem/1.5 'Instrument Sans',sans-serif; letter-spacing:0; text-transform:none; }
 main .kicker.kicker::before { display:none; }
 .hero .kicker.kicker, #methode .kicker.kicker, #reservation .booking-copy .kicker.kicker { color:#9fb0b9; }
 
@@ -23,7 +26,7 @@ body .button.button.button:hover { transform:none; box-shadow:none; }
 .hero .hero-example-slot.hero-example-slot { border-radius:10px; }
 @media(min-width:1100px) {
   .hero.hero { padding-block:168px 128px; }
-  .hero .hero-head.hero-head h1 { font-size:clamp(46px,4.5vw,58px); line-height:1.08; letter-spacing:-.045em; }
+  .hero .hero-head.hero-head h1 { font-size:clamp(48px,4.9vw,62px); line-height:1.08; letter-spacing:-.035em; }
 }
 
 /* Logos en une seule teinte, sans cadre. */
@@ -82,3 +85,8 @@ body .button.button.button:hover { transform:none; box-shadow:none; }
   #temoignages .trust-grid .trust-card blockquote { font-size:1.125rem; }
   .partner-logo.partner-logo { flex-basis:160px; width:160px; }
 }
+
+/* Chiffres un peu moins serrés avec Instrument Sans. */
+#resultats .case-key-result strong, #services .offer-grid-clear .offer-card .offer-price, #services .price-sim-lines div:last-child dd { letter-spacing:-.025em; }
+.hero .hero-example-slot.hero-example-slot strong { letter-spacing:-.01em; }
+#resultats .case-key-result strong { margin-right:4px; }

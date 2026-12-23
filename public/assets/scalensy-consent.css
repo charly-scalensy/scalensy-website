@@ -1,5 +1,5 @@
 .audience-consent[hidden] { display: none; }
-.audience-consent { position: fixed; z-index: 100; bottom: 18px; left: 50%; transform: translateX(-50%); width: min(780px, calc(100% - 32px)); display: flex; align-items: center; gap: 24px; padding: 22px 24px; border: 1px solid #d9e0da; border-radius: 18px; background: #f6f8f2; color: #071722; box-shadow: 0 12px 48px rgba(7,23,34,.18); font: 14px/1.5 'Manrope', sans-serif; }
+.audience-consent { position: fixed; z-index: 100; bottom: 18px; left: 50%; transform: translateX(-50%); width: min(780px, calc(100% - 32px)); display: flex; align-items: center; gap: 24px; padding: 22px 24px; border: 1px solid #d9e0da; border-radius: 18px; background: #f6f8f2; color: #071722; box-shadow: 0 12px 48px rgba(7,23,34,.18); font: 14px/1.5 'Instrument Sans', sans-serif; }
 .audience-consent strong { display: block; margin-bottom: 4px; font-size: 15px; }
 .audience-consent p { margin: 0; color: #46565e; }
 .audience-consent a { color: #071722; text-decoration: underline; text-underline-offset: 3px; }

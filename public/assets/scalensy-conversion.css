@@ -33,7 +33,7 @@
 #temoignages.trust-section #preuves.trust-anchor { position:absolute; top:0; left:0; display:block; width:0; height:0; margin:0; padding:0; border:0; background:transparent; }
 .trust-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; align-items:stretch; margin-top:32px; }
 .trust-card { display:flex; flex-direction:column; gap:22px; min-width:0; margin:0; padding:26px; border:1px solid #dfe5df; border-radius:20px; background:#fff; }
-.trust-topic { align-self:flex-start; margin:0; padding:5px 9px; border-radius:8px; background:#eff4ec; color:#48604e; font:700 .8rem/1.5 'Manrope',sans-serif; }
+.trust-topic { align-self:flex-start; margin:0; padding:5px 9px; border-radius:8px; background:#eff4ec; color:#48604e; font:700 .8rem/1.5 'Instrument Sans',sans-serif; }
 .trust-card blockquote { flex:1; margin:0; color:#142631; font-size:1.05rem; line-height:1.75; letter-spacing:-.02em; }
 .trust-card blockquote strong { font-weight:800; }
 .trust-author { display:flex; align-items:center; gap:12px; min-width:0; padding-top:20px; border-top:1px solid #e6ece4; }
@@ -43,8 +43,8 @@
 .trust-author > span > span { display:block; margin-top:3px; color:#5d707a; font-size:.875rem; line-height:1.5; }
 .founder-intro { display:grid; grid-template-columns:60px minmax(0,1fr); align-items:start; gap:20px; width:100%; max-width:860px; margin:0 auto 26px; padding:26px; border:1px solid #27404b; border-radius:20px; background:#10232d; color:#fff; text-align:left; }
 .founder-photo { display:block; width:60px; height:60px; border-radius:50%; object-fit:cover; object-position:center 25%; }
-.founder-kicker { margin:0 0 8px; color:#b5c5ce; font:700 .75rem/1.5 'Manrope',sans-serif; letter-spacing:.1em; text-transform:uppercase; }
-.founder-intro h3 { margin:0 0 10px; color:#fff; font:600 1.25rem/1.35 'Sora',sans-serif; letter-spacing:-.03em; }
+.founder-kicker { margin:0 0 8px; color:#b5c5ce; font:700 .75rem/1.5 'Instrument Sans',sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.founder-intro h3 { margin:0 0 10px; color:#fff; font:600 1.25rem/1.35 'Instrument Sans',sans-serif; letter-spacing:-.03em; }
 .founder-copy { margin:0; max-width:640px; color:#c7d4da; font-size:.95rem; line-height:1.75; }
 .founder-link { display:inline-block; margin-top:12px; padding-block:4px; color:#ffe188; font-size:.875rem; font-weight:700; line-height:1.5; text-decoration:underline; text-underline-offset:4px; }
 .founder-link:focus-visible { outline:2px solid #ffe188; outline-offset:4px; border-radius:3px; }

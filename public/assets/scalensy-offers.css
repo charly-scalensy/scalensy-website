@@ -1,13 +1,13 @@
 /* Sous les offres : le simulateur de budget. */
 .offer-tool { position:relative; min-width:0; margin-top:24px; padding:26px; border:1px solid #dfe5df; border-radius:20px; background:#f5f7f3; color:#142631; }
 .offer-tool p { margin:0; }
-.offer-tool h3 { margin:8px 0 0; font:700 1.35rem/1.35 'Sora',sans-serif; letter-spacing:-.035em; }
+.offer-tool h3 { margin:8px 0 0; font:700 1.35rem/1.35 'Instrument Sans',sans-serif; letter-spacing:-.035em; }
 .offer-tool-top { color:#526772; font-size:.875rem; font-weight:600; line-height:1.5; }
 
 html:not(.js) .price-sim { display:none; }
 .price-sim { scroll-margin-top:96px; }
 .price-sim-label { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-top:14px; font-size:1rem; font-weight:600; line-height:1.5; }
-.price-sim-label strong { min-width:2ch; font:700 1.75rem/1.2 'Sora',sans-serif; letter-spacing:-.04em; text-align:right; font-variant-numeric:tabular-nums; }
+.price-sim-label strong { min-width:2ch; font:700 1.75rem/1.2 'Instrument Sans',sans-serif; letter-spacing:-.04em; text-align:right; font-variant-numeric:tabular-nums; }
 .price-sim input { --part:26.3%; display:block; width:100%; height:44px; margin:0; background:transparent; cursor:pointer; -webkit-appearance:none; appearance:none; touch-action:pan-y; }
 .price-sim input::-webkit-slider-runnable-track { height:8px; border-radius:8px; background:linear-gradient(90deg,#142631 var(--part),#d3dbd3 var(--part)); }
 .price-sim input::-moz-range-track { height:8px; border-radius:8px; background:linear-gradient(90deg,#142631 var(--part),#d3dbd3 var(--part)); }
@@ -29,7 +29,7 @@ html:not(.js) .price-sim { display:none; }
 .price-sim-lines div:first-child { border-top:0; }
 .price-sim-lines div:last-child { border-top:2px solid #142631; }
 .price-sim-lines div:last-child dt { color:#142631; font-weight:700; }
-.price-sim-lines div:last-child dd { font:700 clamp(1.75rem,3vw,2.25rem)/1.2 'Sora',sans-serif; letter-spacing:-.045em; }
+.price-sim-lines div:last-child dd { font:700 clamp(1.75rem,3vw,2.25rem)/1.2 'Instrument Sans',sans-serif; letter-spacing:-.045em; }
 .price-sim .price-sim-note { min-height:3em; margin-top:6px; line-height:1.5; font-weight:600; }
 .price-sim .price-sim-small { margin-top:8px; color:#526772; font-size:.875rem; line-height:1.55; }
 
