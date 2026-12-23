@@ -1,0 +1,84 @@
+/* Look premium : moins de jaune, moins de cadres, plus d'espace. Chargé en dernier. */
+
+/* Titres plus légers et plus grands. */
+body h1, body h2, body h3, body h4, body .offer-price.offer-price, body .button.button { font-weight:600!important; }
+main .section-title.section-title.section-title, main .compact-head .section-title.section-title.section-title, main .case-head .section-title.section-title.section-title { font-size:clamp(2rem,4.4vw,3.5rem); line-height:1.1; letter-spacing:-.04em; }
+.section.section { padding-block:clamp(72px,10vw,136px); }
+.section.service-overview.service-overview { padding-block:clamp(64px,8vw,112px); }
+main .kicker.kicker, #reservation .booking-copy .kicker.kicker { margin-bottom:16px; color:#5d707a; font:500 1rem/1.5 'Manrope',sans-serif; letter-spacing:0; text-transform:none; }
+main .kicker.kicker::before { display:none; }
+.hero .kicker.kicker, #methode .kicker.kicker, #reservation .booking-copy .kicker.kicker { color:#9fb0b9; }
+
+/* Boutons : angles francs, sans halo. Le jaune est réservé à la réservation. */
+body .button.button.button { border-radius:12px; box-shadow:none; transition:background-color .2s, color .2s, border-color .2s; }
+body .button.button.button:hover { transform:none; box-shadow:none; }
+.nav .nav-inner > a.button.button--booking.button[href="#reservation"] { border-color:rgba(255,255,255,.3); background:transparent; color:#fff; }
+.nav .nav-inner > a.button.button--booking.button[href="#reservation"]:is(:hover,:focus-visible) { border-color:#fff; background:#fff; color:#071722; }
+
+/* Accueil. */
+.hero .hero-head h1.hero-title, .hero .hero-head h1 { color:#8ea1ab; }
+.hero .hero-head h1 .hl { display:block; color:#fff; }
+.hero .hero-offer-note.hero-offer-note { max-width:560px; margin-top:28px; padding-top:20px; border-top:1px solid rgba(255,255,255,.14); color:#b7c5cc; font-size:.9688rem; font-weight:500; line-height:1.7; }
+.hero .hero-example.hero-example { border-radius:16px; box-shadow:0 30px 70px rgba(0,0,0,.35); }
+.hero .hero-example-slot.hero-example-slot { border-radius:10px; }
+@media(min-width:1100px) {
+  .hero.hero { padding-block:168px 128px; }
+  .hero .hero-head.hero-head h1 { font-size:clamp(46px,4.5vw,58px); line-height:1.08; letter-spacing:-.045em; }
+}
+
+/* Logos en une seule teinte, sans cadre. */
+.partners-band.partners-band { padding:40px 0 44px; }
+.partners-heading.partners-heading h2 { color:#5d707a; font-weight:500!important; }
+.partner-logo.partner-logo { flex-basis:190px; width:190px; height:60px; padding:0 12px; border:0; background:transparent; }
+.partner-logo img { filter:grayscale(1) contrast(1.15); mix-blend-mode:multiply; opacity:.72; }
+.partner-logo.partner-logo--othello span { opacity:.72; }
+#resultats #cas-plateforme .case-client-logo img { filter:grayscale(1) brightness(.45); }
+
+/* Charly. */
+.founder-band.founder-band { padding-block:clamp(64px,8vw,112px); border-bottom:0; }
+.founder-band .founder-band-grid { grid-template-columns:minmax(0,360px) minmax(0,1fr); gap:72px; max-width:none; }
+.founder-band .founder-band-grid img { height:410px; border-radius:16px; }
+.founder-band .founder-band-grid h2 { font-size:clamp(1.9rem,3.6vw,2.9rem); line-height:1.12; letter-spacing:-.04em; }
+.founder-band .founder-band-copy { font-size:1.1875rem; }
+
+/* Trois points, séparés par un filet au lieu de cartes. */
+.service-overview .service-overview-list { gap:48px; margin-top:48px; }
+.service-overview .service-overview-list li { padding:28px 0 0; border:0; border-top:1px solid #142631; border-radius:0; background:transparent; }
+.service-overview .service-overview-list .overview-icon { width:28px; height:28px; margin-bottom:28px; padding:0; border-radius:0; background:transparent; stroke:#142631; stroke-width:1.5; }
+.service-overview .service-overview-list strong { font-size:1.25rem; font-weight:600; }
+
+/* Avis. */
+#temoignages .trust-grid .trust-card { border-radius:16px; }
+#temoignages .trust-grid .trust-card:not(.trust-card--video) { padding:32px 36px; border-color:transparent; }
+#temoignages .trust-grid .trust-topic { padding:0; background:transparent; color:#5d707a; font-weight:500; }
+#temoignages .trust-grid .trust-card blockquote { font-size:1.25rem; line-height:1.6; }
+#temoignages .trust-grid .trust-card blockquote strong { font-weight:700; }
+
+/* Offres et simulateur. */
+#services .offer-grid-clear .offer-card.offer-card { padding:32px; border-radius:16px; }
+#services .offer-grid-clear .offer-card.featured.featured { border:1px solid #071722; box-shadow:0 30px 60px rgba(7,23,34,.18); }
+#services .offer-grid-clear .featured .level-tag.level-tag { color:#9fb0b9; }
+#services .offer-grid-clear .offer-card .offer-pos { font-weight:500; }
+#services .offer-grid-clear .offer-card .offer-price { font-size:clamp(2.1rem,3.2vw,2.75rem); }
+#services .offer-grid-clear .offer-card .cta-note { font-weight:500; letter-spacing:0; }
+#services .offer-tool.offer-tool, #services .offer-compare.offer-compare { margin-top:24px; padding:36px; border-color:transparent; border-radius:16px; }
+
+/* Résultats : le chiffre porte la carte. */
+#resultats .case-card.case-preview.case-preview { padding:32px; border-radius:16px; border-color:transparent; }
+#resultats .case-key-result.case-key-result { margin:28px 0 22px; padding:0; border-radius:0; background:transparent; }
+#resultats .case-key-result strong { font-size:clamp(2.75rem,5vw,3.75rem); font-weight:600; }
+
+/* Réservation. */
+#reservation .booking-box.booking-box { border-radius:20px; }
+
+@media(max-width:980px) { .founder-band .founder-band-grid { grid-template-columns:minmax(0,320px) minmax(0,1fr); gap:40px; } .founder-band .founder-band-grid img { height:380px; } }
+@media(max-width:700px) {
+  .founder-band .founder-band-grid { grid-template-columns:1fr; gap:28px; }
+  .founder-band .founder-band-grid img { height:340px; }
+  .service-overview .service-overview-list { gap:32px; margin-top:32px; }
+  .service-overview .service-overview-list li { display:block; padding-top:22px; }
+  .service-overview .service-overview-list .overview-icon { margin-bottom:16px; }
+  #services .offer-grid-clear .offer-card.offer-card, #services .offer-tool.offer-tool, #services .offer-compare.offer-compare, #resultats .case-card.case-preview.case-preview, #temoignages .trust-grid .trust-card:not(.trust-card--video) { padding:24px; }
+  #temoignages .trust-grid .trust-card blockquote { font-size:1.125rem; }
+  .partner-logo.partner-logo { flex-basis:160px; width:160px; }
+}
