@@ -1,4 +1,4 @@
-/* Simulateur de budget et liste qui se trie. Tarifs : 499 € au départ, 150 € par rendez-vous, départ déduit. */
+/* Simulateur de budget. Tarifs : 499 € au départ, 150 € par rendez-vous, départ déduit. */
 (() => {
   'use strict';
   const START = 499, UNIT = 150;
@@ -64,11 +64,5 @@
       range.value = 1;
       show();
     }
-  }
-
-  const list = document.querySelector('.list-demo');
-  if (list && !calm) {
-    list.classList.add('is-armed');
-    once(list, .55, () => setTimeout(() => list.classList.add('is-playing'), 350));
   }
 })();
