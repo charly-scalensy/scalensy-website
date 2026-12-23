@@ -57,6 +57,11 @@ main .section-title.section-title, main .compact-head .section-title.section-tit
 .section.case-section, .section.booking, #reservation { background:#f5f7f3; }
 .case-card.case-preview, #services .offer-grid-clear .offer-card:not(.featured) { border-color:#dfe5df; background:#fff; box-shadow:none; }
 #resultats .case-key-result { border-left:0; border-radius:14px; }
+/* Études de cas : le logo du client, à la même hauteur dans chaque carte. */
+#resultats .case-card.case-preview h3.case-client-logo { display:flex; align-items:center; justify-content:flex-start; gap:11px; height:44px; margin:0 0 10px; font-size:1.375rem; letter-spacing:-.04em; }
+.case-client-logo img { display:block; flex:0 0 auto; max-width:100%; }
+.case-client-logo img + span { margin-left:-9px; }
+.case-client-logo img:not(:last-child) { width:46px; height:46px; margin:-1px 0 -1px -8px; mix-blend-mode:multiply; }
 #comparatif.offer-compare { border-color:#dfe5df; background:#f5f7f3; }
 
 /* « Scalensy, c'est… » : une icône par point. */
