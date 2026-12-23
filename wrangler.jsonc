@@ -1,0 +1,27 @@
+{
+  "name": "sweet-wood-0bab",
+  "account_id": "acd7cfd72cddf7f0e3381ad1ad14a561",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-08-29",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/index.html", "/__events", "/api/contact", "/__home-live-8efd96dc"]
+  },
+  "d1_databases": [{
+    "binding": "CONTACT_DB",
+    "database_name": "scalensy-contact",
+    "database_id": "98ca7716-a8ac-4a04-a27f-8ce8b4dafb39"
+  }],
+  "send_email": [{"name": "CONTACT_EMAIL", "destination_address": "charly@scalensy.com"}],
+  "triggers": {"crons": ["*/15 * * * *"]},
+  "logpush": false,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {"enabled": true, "head_sampling_rate": 1, "persist": true, "invocation_logs": true},
+    "traces": {"enabled": false, "persist": true, "head_sampling_rate": 1}
+  }
+}

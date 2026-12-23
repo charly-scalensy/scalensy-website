@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="/assets/scalensy-consent.css">
+  <script src="/assets/scalensy-consent.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales — Scalensy</title>
+  <meta name="description" content="Mentions légales du site Scalensy.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#071722">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#071722; --paper:#f6f8f2; --white:#fff; --muted:#5c6b72; --line:#d9e0da; --yellow:#ffd84a; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 "Manrope",sans-serif; }
+    header { padding:22px 0; background:var(--ink); }
+    .container { width:min(calc(100% - 32px),860px); margin:auto; }
+    .brand { display:inline-flex; align-items:center; gap:10px; color:var(--white); font:700 20px "Sora",sans-serif; text-decoration:none; }
+    .brand img { width:32px; height:32px; object-fit:contain; mix-blend-mode:screen; }
+    main { padding:72px 0 96px; }
+    h1,h2 { font-family:"Sora",sans-serif; letter-spacing:-.04em; }
+    h1 { margin:0 0 14px; font-size:clamp(40px,7vw,66px); line-height:1; }
+    h2 { margin:38px 0 8px; font-size:22px; }
+    p,li { color:var(--muted); }
+    .intro { max-width:700px; font-size:18px; }
+    .card { margin-top:36px; padding:clamp(24px,5vw,48px); border:1px solid var(--line); border-radius:24px; background:var(--white); }
+    a { color:var(--ink); text-underline-offset:4px; }
+    .back { display:inline-flex; margin-top:34px; padding:12px 18px; border-radius:999px; background:var(--yellow); font-weight:700; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header><div class="container"><a class="brand" href="/"><img src="assets/scalensy-logo.png" alt=""><span>scalensy</span></a></div></header>
+  <main class="container">
+    <h1>Mentions légales</h1>
+    <p class="intro">Informations relatives à l'édition et au fonctionnement du site scalensy.com.</p>
+    <div class="card">
+      <h2>Éditeur du site</h2>
+      <p>Le site Scalensy est édité par Charly Umande, responsable de la publication.</p>
+      <p>Contact : <a href="mailto:charly@scalensy.com">charly@scalensy.com</a> · <a href="tel:+33783315463">07 83 31 54 63</a></p>
+
+      <h2>Hébergement</h2>
+      <p>Le site est hébergé par Cloudflare, Inc. Les informations relatives à cet hébergeur sont disponibles sur <a href="https://www.cloudflare.com/" target="_blank" rel="noopener">cloudflare.com</a>.</p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>Les textes, éléments graphiques, marques et contenus propres à Scalensy présents sur ce site ne peuvent être reproduits ou réutilisés sans autorisation préalable. Les marques et logos de services tiers appartiennent à leurs propriétaires respectifs.</p>
+
+      <h2>Responsabilité</h2>
+      <p>Scalensy s'efforce de maintenir des informations exactes et à jour. Les contenus du site présentent les services proposés et ne constituent pas une garantie de résultat commercial.</p>
+
+      <h2>Données personnelles</h2>
+      <p>Les informations relatives au traitement des données sont détaillées dans la <a href="/confidentialite">politique de confidentialité</a>.</p>
+    </div>
+    <a class="back" href="/">Retour au site</a>
+    <button type="button" class="audience-settings" data-consent-open>Gérer les cookies</button>
+  </main>
+  <section id="audience-consent" class="audience-consent" role="region" aria-label="Choix des cookies de mesure d’audience" hidden>
+    <div><strong>Mesure d’audience</strong><p>Avec votre accord, Google Analytics nous aide à comprendre les visites du site. Vous pouvez refuser ou changer d’avis à tout moment. <a href="/confidentialite">En savoir plus</a></p></div>
+    <div class="audience-consent-actions"><button type="button" data-consent-value="denied">Refuser</button><button type="button" data-consent-value="granted">Accepter</button></div>
+  </section>
+</body>
+</html>

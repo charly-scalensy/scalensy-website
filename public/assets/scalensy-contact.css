@@ -1,0 +1,57 @@
+.offer-price .price-duration { display: block; margin-top: 8px; color: inherit; font-size: .95rem; font-weight: 600; line-height: 1.5; letter-spacing: 0; }
+.offer-extra { margin: -2px 0 20px; color: #5c6b72; font-size: .875rem; line-height: 1.5; }
+.featured .offer-extra { color: #c0ced4; }
+.budget-guide { display: grid; grid-template-columns: .85fr 1.4fr; gap: 40px; margin: 28px 0; padding: 32px; border: 1px solid #d9e0da; border-radius: 22px; background: #fff; }
+.budget-intro .kicker { margin-bottom: 14px; font-size: .75rem; }
+.budget-intro h3 { margin: 0; font-family: 'Sora', sans-serif; font-size: clamp(1.4rem, 2.3vw, 1.8rem); line-height: 1.3; letter-spacing: -.04em; }
+.budget-items { display: grid; gap: 20px; }
+.budget-items > div + div { padding-top: 20px; border-top: 1px solid #e4e9e4; }
+.budget-items strong { font-size: 1rem; line-height: 1.5; }
+.budget-items p { margin: 6px 0 0; color: #5c6b72; font-size: .95rem; line-height: 1.65; }
+.booking .booking-box { display: block; padding: clamp(24px, 4vw, 48px); }
+.booking .booking-copy h2 { max-width: 24ch; font-size: clamp(2rem, 3.7vw, 2.7rem); line-height: 1.15; }
+.booking .booking-copy { max-width: none; margin: 0; text-align: left; }
+.booking .booking-copy > p { max-width: 64ch; margin: 16px 0; font-size: 1rem; line-height: 1.7; }
+.booking .booking-meta { justify-content: flex-start; margin: 18px 0; }
+.booking .calendar { margin-top: 26px; min-height: 660px; }
+.booking .calendar iframe { height: 660px; }
+.contact-open-link { padding: 0; border: 0; background: none; color: #ffd84a; font: 600 .9rem/1.6 'Manrope',sans-serif; text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 5px; }
+.contact-dialog { width: min(580px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); margin: auto; padding: 0; border: 1px solid #53636d; border-radius: 24px; background: #0b1b26; color: #f6f8f2; overflow: auto; box-shadow: 0 24px 100px rgba(0,0,0,.4); }
+.contact-dialog::backdrop { background: rgba(5,15,23,.7); backdrop-filter: blur(5px); }
+.contact-dialog .contact-panel { padding: 34px; border: 0; border-radius: 0; background: none; }
+.contact-dialog .contact-form h3 { padding-right: 32px; font-size: 1.5rem; }
+.contact-dialog-close { position: absolute; top: 15px; right: 15px; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #586b77; border-radius: 50%; background: #152d3c; color: #f6f8f2; font-size: 28px; cursor: pointer; }
+.contact-dialog-close:focus-visible, .contact-open-link:focus-visible { outline: 2px solid #ffd84a; outline-offset: 4px; }
+body:has(.contact-dialog[open]) { overflow: hidden; }
+.contact-dialog .contact-return { border: 0; padding: 0; background: none; font: 600 1rem/1.5 'Manrope',sans-serif; cursor: pointer; text-decoration: underline; }
+@media (prefers-reduced-motion:no-preference) { .contact-dialog[open] { animation: contact-appear .25s ease-out; } @keyframes contact-appear { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } } }
+.contact-benefits { display: grid; gap: 14px; padding: 0; margin: 26px 0; list-style: none; color: #c3d0d5; font-size: 1rem; line-height: 1.6; }
+.contact-benefits li { position: relative; padding-left: 20px; }
+.contact-benefits li::before { content: ''; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; background: #ffd84a; border-radius: 50%; }
+.booking .booking-copy .contact-followup { margin-top: 24px; color: #aebdc3; font-size: .875rem; }
+.contact-panel { position: relative; z-index: 1; min-width: 0; padding: clamp(22px, 3vw, 32px); border: 1px solid rgba(255,255,255,.17); border-radius: 20px; background: rgba(255,255,255,.055); }
+.contact-form h3, .contact-success h3 { margin: 0 0 8px; color: #fff; font-family: 'Sora', sans-serif; font-size: 1.3rem; line-height: 1.4; letter-spacing: -.025em; }
+.contact-form-intro { margin: 0 0 24px; color: #b8c8ce; font-size: .95rem; line-height: 1.5; }
+.contact-field { display: grid; gap: 8px; margin-bottom: 18px; }
+.contact-field label { color: #f6f8f2; font-size: .9rem; font-weight: 600; line-height: 1.5; }
+.contact-field label span { color: #b1c2ca; font-weight: 400; }
+.contact-field input, .contact-field select, .contact-field textarea { display: block; width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid #61727b; border-radius: 10px; background: #10222e; color: #f6f8f2; font: 400 1rem/1.5 'Manrope', sans-serif; box-sizing: border-box; }
+.contact-field input::placeholder, .contact-field textarea::placeholder { color: #94a8b4; opacity: 1; }
+.contact-field select { appearance: none; padding-right: 40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23c3d0d5' stroke-width='2'/%3E%3C/svg%3E"); background-position: right 15px center; background-repeat: no-repeat; }
+.contact-field select option { color: #f6f8f2; background: #10222e; }
+.contact-field textarea { min-height: 100px; resize: vertical; }
+.contact-field input:focus, .contact-field select:focus, .contact-field textarea:focus { outline: 2px solid #ffd84a; outline-offset: 3px; border-color: #ffd84a; }
+.contact-form .contact-submit { width: 100%; min-height: 50px; border: 0; cursor: pointer; font-size: 1rem; }
+.contact-submit:disabled { opacity: .65; cursor: progress; }
+.contact-panel .contact-privacy { margin: 14px 0 0; color: #b1c2ca; font-size: .8rem; line-height: 1.6; }
+.contact-privacy a { color: #f6f8f2; text-underline-offset: 3px; }
+.contact-honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
+.contact-status { margin: 18px 0 0; padding: 14px; border: 1px solid #ffd84a; border-radius: 10px; color: #ffe9a3; font-size: .95rem; line-height: 1.6; }
+.contact-status[hidden], .contact-success[hidden], .contact-form[hidden] { display: none; }
+.contact-success { padding: 24px 0; }
+.contact-success:focus, .contact-status:focus { outline: none; }
+.contact-success-icon { display: grid; width: 46px; height: 46px; place-items: center; margin-bottom: 20px; border: 1px solid #ffd84a; border-radius: 50%; color: #ffd84a; font-size: 1.4rem; }
+.contact-success p { margin: 14px 0 26px; color: #c3d0d5; font-size: 1rem; line-height: 1.7; }
+.contact-return { color: #ffd84a; font-weight: 600; text-underline-offset: 5px; }
+@media (max-width: 840px) { .budget-guide { grid-template-columns: 1fr; gap: 24px; padding: 26px; } .booking .booking-box { grid-template-columns: 1fr; gap: 30px; } .booking .booking-copy h2 { max-width: 19ch; } }
+@media (max-width: 480px) { .booking .booking-box { padding: 24px 14px; } .booking .calendar, .booking .calendar iframe { min-height: 740px; height: 740px; } .contact-dialog .contact-panel { padding: 28px 20px 22px; } .budget-guide { padding: 22px 18px; } .contact-field label { font-size: .95rem; } }

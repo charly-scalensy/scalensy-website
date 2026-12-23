@@ -1,0 +1,52 @@
+.method-clear-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:32px; }
+.method-clear-grid article { min-width:0; padding:24px; border:1px solid #dfe5df; border-radius:18px; background:#fff; }
+.method-step { display:inline-block; padding:5px 10px; border-radius:999px; background:#0b1922; color:#ffe080; font-size:.8rem; font-weight:700; }
+.method-clear-grid h3 { margin:18px 0 10px; color:#142631; font-size:1.15rem; line-height:1.35; letter-spacing:-.025em; }
+.method-clear-grid p,.method-responsibilities p { margin:0; color:#526772; font-size:.95rem; line-height:1.7; }
+.method-responsibilities { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:24px; padding-top:24px; border-top:1px solid #dfe5df; }
+.method-responsibilities strong { color:#142631; }
+.calling-option { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; margin:28px 0 0; padding:28px; border:1px solid #dfe5df; border-radius:20px; background:#0b1922; color:#fff; }
+.calling-option .kicker { color:#ffe080; margin-bottom:12px; }
+.calling-option h3 { max-width:650px; margin:0 0 12px; font-size:clamp(22px,2.4vw,30px); line-height:1.2; letter-spacing:-.035em; }
+.calling-option p:not(.kicker) { max-width:710px; margin:0; color:#c3d0d5; font-size:.95rem; line-height:1.7; }
+.calling-option .calling-price { margin-top:14px!important; }
+.calling-price strong { color:#fff; }
+.calling-option .button { white-space:normal; text-align:center; font-size:.875rem; }
+.pilot-plan { margin-top:44px; padding:32px; border:1px solid #dfe5df; border-radius:22px; background:#fff; }
+.pilot-plan-heading { max-width:720px; }
+.pilot-plan-heading .kicker { margin-bottom:12px; }
+.pilot-plan h3 { margin:0 0 12px; color:#142631; font-size:clamp(24px,2.8vw,32px); line-height:1.2; letter-spacing:-.035em; }
+.pilot-plan-heading > p:last-child { margin:0; color:#526772; font-size:.95rem; line-height:1.7; }
+.pilot-timeline { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; padding:0; margin:28px 0 24px; list-style:none; }
+.pilot-timeline li { position:relative; min-width:0; padding-top:22px; border-top:3px solid #cbd9cc; }
+.pilot-timeline li::before { content:''; position:absolute; top:-7px; left:0; width:11px; height:11px; border-radius:50%; background:#0b1922; }
+.pilot-timeline li > span { color:#5d707a; font-size:.8rem; font-weight:700; }
+.pilot-timeline h4 { margin:10px 0 8px; color:#142631; font-size:1rem; line-height:1.4; }
+.pilot-timeline p { margin:0; color:#526772; font-size:.9rem; line-height:1.65; }
+.pilot-deliverables { display:grid; gap:10px; padding-top:22px; border-top:1px solid #dfe5df; }
+.pilot-deliverables p { margin:0; color:#526772; font-size:.95rem; line-height:1.7; }
+.pilot-deliverables strong { color:#142631; }
+@media(max-width:980px) { .method-clear-grid,.pilot-timeline { grid-template-columns:repeat(2,minmax(0,1fr)); } .calling-option { grid-template-columns:1fr; gap:20px; } .calling-option .button { justify-self:start; } }
+@media(max-width:600px) { .method-clear-grid,.method-responsibilities,.pilot-timeline { grid-template-columns:1fr; } .method-clear-grid { gap:12px; } .method-clear-grid article { padding:20px; } .method-clear-grid h3 { margin-top:14px; } .calling-option,.pilot-plan { padding:22px; border-radius:18px; } .pilot-timeline { gap:22px; } .calling-option .button { width:100%; } .method-responsibilities { gap:16px; } }
+/* One complete proof section, directly after the client logos. */
+#temoignages.trust-section { position:relative; width:100%; max-width:none; margin:0; padding:60px 0; border:0; border-radius:0; background:#f5f7f3; color:#142631; }
+#temoignages.trust-section #preuves.trust-anchor { position:absolute; top:0; left:0; display:block; width:0; height:0; margin:0; padding:0; border:0; background:transparent; }
+.trust-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; align-items:stretch; margin-top:32px; }
+.trust-card { display:flex; flex-direction:column; gap:22px; min-width:0; margin:0; padding:26px; border:1px solid #dfe5df; border-radius:20px; background:#fff; }
+.trust-topic { align-self:flex-start; margin:0; padding:5px 9px; border-radius:8px; background:#eff4ec; color:#48604e; font:700 .8rem/1.5 'Manrope',sans-serif; }
+.trust-card blockquote { flex:1; margin:0; color:#142631; font-size:1.05rem; line-height:1.75; letter-spacing:-.02em; }
+.trust-card blockquote strong { font-weight:800; }
+.trust-author { display:flex; align-items:center; gap:12px; min-width:0; padding-top:20px; border-top:1px solid #e6ece4; }
+.trust-author img { display:block; flex:0 0 48px; width:48px; height:48px; border-radius:50%; object-fit:cover; }
+.trust-author > span { min-width:0; }
+.trust-author strong { display:block; font-size:.95rem; line-height:1.5; font-weight:800; }
+.trust-author > span > span { display:block; margin-top:3px; color:#5d707a; font-size:.875rem; line-height:1.5; }
+.founder-intro { display:grid; grid-template-columns:60px minmax(0,1fr); align-items:start; gap:20px; width:100%; max-width:860px; margin:0 auto 26px; padding:26px; border:1px solid #27404b; border-radius:20px; background:#10232d; color:#fff; text-align:left; }
+.founder-photo { display:block; width:60px; height:60px; border-radius:50%; object-fit:cover; object-position:center 25%; }
+.founder-kicker { margin:0 0 8px; color:#b5c5ce; font:700 .75rem/1.5 'Manrope',sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.founder-intro h3 { margin:0 0 10px; color:#fff; font:600 1.25rem/1.35 'Sora',sans-serif; letter-spacing:-.03em; }
+.founder-copy { margin:0; max-width:640px; color:#c7d4da; font-size:.95rem; line-height:1.75; }
+.founder-link { display:inline-block; margin-top:12px; padding-block:4px; color:#ffe188; font-size:.875rem; font-weight:700; line-height:1.5; text-decoration:underline; text-underline-offset:4px; }
+.founder-link:focus-visible { outline:2px solid #ffe188; outline-offset:4px; border-radius:3px; }
+@media(max-width:900px) { .trust-grid { grid-template-columns:1fr; gap:14px; } .trust-card { padding:24px; gap:18px; } .trust-author { padding-top:16px; } }
+@media(max-width:600px) { #temoignages.trust-section { padding:44px 0; } .trust-grid { margin-top:26px; } .trust-card { padding:22px; } .trust-card blockquote { font-size:1rem; } .founder-intro { grid-template-columns:48px minmax(0,1fr); gap:14px; padding:20px; border-radius:18px; } .founder-photo { width:48px; height:48px; } .founder-intro h3 { font-size:1.1rem; } .founder-copy { font-size:.875rem; } }
