@@ -226,3 +226,5 @@ a.button.button--offers[href="#services"]:is(:hover,:focus-visible) { background
 .founder-band a { display:inline-block; padding-block:8px; color:#142631; font-weight:700; text-decoration:underline; text-underline-offset:4px; }
 .founder-band a:focus-visible { outline:2px solid #142631; outline-offset:4px; border-radius:3px; }
 @media(max-width:700px) { .founder-band { padding:36px 0; } .founder-band-grid { grid-template-columns:1fr; gap:22px; } .founder-band img { height:260px; } }
+
+.partner-logo--remarquable { border-color:#1b0205; background:#1b0205; }
