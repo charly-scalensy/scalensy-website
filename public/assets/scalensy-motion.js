@@ -3,6 +3,16 @@
   'use strict';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
 
+  const card = document.querySelector('.hero-example');
+  if (card && window.matchMedia('(max-width: 1099px)').matches) {
+    card.classList.add('is-waiting');
+    new IntersectionObserver((entries, observer) => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      card.classList.remove('is-waiting');
+      observer.disconnect();
+    }, {threshold: .6}).observe(card);
+  }
+
   const path = document.querySelector('.method-path');
   if (path) {
     const steps = Array.from(path.children);
