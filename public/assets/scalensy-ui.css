@@ -1,0 +1,70 @@
+/* Harmonisation visuelle. Chargé en dernier. Quatre couleurs : bleu nuit, blanc, vert très clair, jaune. */
+
+/* Exemple de rendez-vous, à droite du titre sur ordinateur. */
+.hero-example { display:none; }
+@media(min-width:1100px) {
+  .hero > .container { display:grid; grid-template-columns:minmax(0,1fr) 340px; align-items:center; gap:56px; }
+  .hero .hero-head h1 { font-size:clamp(46px,4.5vw,58px); }
+  .hero .hero-offer-note { text-wrap:balance; }
+  .hero-example { position:relative; z-index:1; display:block; padding:22px; border-radius:20px; background:#fff; color:#142631; box-shadow:0 0 0 8px rgba(255,255,255,.07); }
+  .hero-example p { margin:0; }
+  .hero-example-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .hero-example-top strong { font:700 1.0625rem/1.4 'Sora',sans-serif; letter-spacing:-.025em; }
+  .hero-example-top span { padding:3px 10px; border:1px solid #c9d3cb; border-radius:20px; color:#526772; font-size:.8125rem; font-weight:600; }
+  .hero-example .hero-example-slot { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; margin:16px 0 4px; padding:14px 16px; border-radius:14px; background:#ffd84a; color:#071722; font-size:.9375rem; font-weight:600; }
+  .hero-example-slot strong { font:700 1.5rem/1.2 'Sora',sans-serif; letter-spacing:-.04em; }
+  .hero-example-slot span:last-child { flex-basis:100%; }
+  .hero-example dl { margin:0; }
+  .hero-example dl div { padding:12px 0; border-bottom:1px solid #e6ece4; }
+  .hero-example dt { color:#526772; font-size:.8125rem; line-height:1.5; }
+  .hero-example dd { margin:0; font-size:.9688rem; font-weight:700; line-height:1.45; }
+  .hero-example ul { display:grid; gap:6px; margin:14px 0 0; padding:0; list-style:none; font-size:.9375rem; line-height:1.5; }
+  .hero-example li { display:flex; align-items:center; gap:9px; }
+  .hero-example li::before { content:'✓'; color:#28744c; font-weight:800; }
+}
+
+/* Logos : même carte blanche pour tous. */
+.partner-logo { padding:14px 22px; border-color:#dfe5df; }
+.partner-logo img { max-height:44px; }
+.partner-logo .partner-img--rendeve { width:92px; }
+.partner-logo .partner-img--pja { width:142px; }
+
+/* Un seul bouton jaune par endroit. */
+a.button.button--offers[href="#services"] { border:1px solid rgba(255,255,255,.42); background:transparent; color:#fff; box-shadow:none; }
+a.button.button--offers[href="#services"]:is(:hover,:focus-visible) { border-color:#fff; background:#fff; color:#071722; }
+#services .offer-card:not(.featured) .button { border:1px solid #142631; background:transparent; color:#142631; box-shadow:none; }
+#services .offer-card:not(.featured) .button:is(:hover,:focus-visible) { background:#142631; color:#fff; }
+
+/* Titres : même taille, tous à gauche. */
+main .section-title.section-title, main .compact-head .section-title.section-title, main .case-head .section-title.section-title { font-size:clamp(1.875rem,3.8vw,3rem); line-height:1.15; letter-spacing:-.045em; }
+#resultats .case-head.case-head { display:block; justify-items:start; text-align:left; }
+#resultats .case-head.case-head > div { max-width:none; margin:0; text-align:left; }
+#resultats .case-head.case-head .kicker { justify-content:flex-start; }
+#resultats .case-head.case-head .section-title { max-width:none; margin-inline:0; text-align:left; }
+.journey-next--center, #services .offer-compare-jump { text-align:left; }
+
+/* Fonds : aplats alternés, sans halo ni dégradé. */
+.hero::before, .hero::after, .offers::before, .case-card::before, .booking-box::after { display:none; }
+.section.offers, .section.faq-section { background:#fff; }
+.section.case-section, .section.booking, #reservation { background:#f5f7f3; }
+.case-card.case-preview, #services .offer-grid-clear .offer-card:not(.featured) { border-color:#dfe5df; background:#fff; box-shadow:none; }
+#resultats .case-key-result { border-left:0; border-radius:14px; }
+#comparatif.offer-compare { border-color:#dfe5df; background:#f5f7f3; }
+
+/* « Scalensy, c'est… » : une icône par point. */
+.service-overview-list { gap:20px; margin-top:28px; }
+.service-overview-list li { padding:24px; border:1px solid #dfe5df; border-radius:20px; background:#fff; }
+.overview-icon { display:block; width:48px; height:48px; margin-bottom:18px; padding:12px; box-sizing:border-box; border-radius:14px; background:#071722; fill:none; stroke:#ffd84a; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+
+/* Textes du menu et du bas de page plus lisibles. */
+.nav .nav-links a, .nav .nav-inner > .button { font-size:1rem; }
+.nav .nav-links a { color:#dbe4e8; }
+footer .footer-meta, footer .footer-meta :is(a,button,span) { color:#c3d0d5; font-size:.9375rem; line-height:1.6; }
+@media(max-width:980px) { .nav .nav-links a { font-size:1.0625rem; } }
+@media(max-width:700px) {
+  .service-overview-list li { display:grid; grid-template-columns:48px minmax(0,1fr); column-gap:16px; padding:18px; }
+  .overview-icon { grid-row:1 / span 2; margin:0; }
+}
+
+/* La carte de réservation respire sous la FAQ. */
+#reservation.booking { padding-top:clamp(28px,5vw,64px); }
