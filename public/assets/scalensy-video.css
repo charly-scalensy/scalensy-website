@@ -9,4 +9,12 @@
 .trust-video-actions svg { display: block; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .trust-video-actions svg[hidden] { display: none; }
 .trust-video-text { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Recouvre l'étiquette incrustée dans la vidéo pour rendre le nom de l'entreprise cliquable. */
+.trust-video-name { position: absolute; top: 2.6%; left: 3.2%; min-width: 31%; margin: 0; padding: 8px 14px 9px 22px; border-radius: 10px; background: #04151f; color: #fff; line-height: 1.35; }
+.trust-video-name::before { content: ''; position: absolute; top: 11px; bottom: 11px; left: 11px; width: 3px; border-radius: 2px; background: #ffd645; }
+.trust-video-name strong { display: block; font-size: .8125rem; font-weight: 700; }
+.trust-video-name span { display: block; color: #bccbd2; font-size: .75rem; }
+.trust-video-name a, .trust-author a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.trust-video-name a { color: #fff; }
+.trust-video-name a:focus-visible, .trust-author a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 3px; }
 @media(max-width:900px) { .trust-card--video { justify-self: center; width: 100%; max-width: 440px; } }
