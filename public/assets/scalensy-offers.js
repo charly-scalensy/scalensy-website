@@ -66,3 +66,18 @@
     }
   }
 })();
+
+/* « Qui fait quoi » replié sur mobile, et liens qui ouvrent le bloc visé. */
+(() => {
+  'use strict';
+  const fold = document.querySelector('.compare-fold');
+  const small = window.matchMedia('(max-width:980px)');
+  const fit = () => { fold.open = !small.matches; fold.querySelector('summary').tabIndex = small.matches ? 0 : -1; };
+  if (fold) { fit(); small.addEventListener('change', fit); }
+  const openTarget = hash => {
+    if (hash === '#comparatif' && fold) fold.open = true;
+    if (hash === '#tarifs-listes') document.querySelector(hash).open = true;
+  };
+  document.querySelectorAll('a[href="#comparatif"], a[href="#tarifs-listes"]').forEach(link => link.addEventListener('click', () => openTarget(link.hash)));
+  openTarget(window.location.hash);
+})();

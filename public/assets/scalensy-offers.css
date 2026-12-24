@@ -41,3 +41,26 @@ html:not(.js) .price-sim { display:none; }
 .price-sim-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:0 56px; align-items:center; }
 @media(max-width:980px) { .price-sim-grid { grid-template-columns:minmax(0,1fr); } .price-sim-lines { margin-top:14px; } }
 @media(max-width:600px) { .offer-tool { padding:20px; } }
+
+/* « Qui fait quoi » : ouvert sur ordinateur, replié sur mobile. */
+.compare-fold.compare-fold, .compare-fold.compare-fold:hover { border:0; background:transparent; }
+.compare-fold > summary { padding:0; }
+.compare-fold > summary h3 { margin:0; }
+.compare-fold > .offer-compare-list { margin-top:14px; }
+.compare-fold.compare-fold > p { max-width:none; margin:0; padding-top:14px; border-top:1px solid #e1e7e1; color:#526772; font-size:.875rem; }
+@media(min-width:981px) {
+  .compare-fold > summary { cursor:default; pointer-events:none; }
+  .compare-fold > summary::after { display:none; }
+}
+@media(max-width:980px) {
+  .compare-fold > summary { position:relative; min-height:34px; padding-right:46px; display:flex; align-items:center; }
+  .compare-fold > summary::after { top:50%; right:0; transform:translateY(-50%); }
+}
+
+/* Tarifs des listes. */
+#tarifs-listes { scroll-margin-top:96px; }
+.list-prices { width:100%; max-width:760px; margin:4px 0 18px; border-collapse:collapse; color:#142631; font-variant-numeric:tabular-nums; }
+.list-prices th, .list-prices td { padding:12px 14px 12px 0; border-bottom:1px solid #dfe5df; font-size:1rem; line-height:1.4; text-align:left; vertical-align:bottom; }
+.list-prices thead th { color:#526772; font-size:.875rem; font-weight:500; }
+.list-prices tbody th { font-weight:500; }
+.list-prices td { font-weight:700; white-space:nowrap; }
