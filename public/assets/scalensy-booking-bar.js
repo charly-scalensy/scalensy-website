@@ -1,7 +1,9 @@
-/* Barre de réservation sur mobile : après le bouton du haut, avant le calendrier, et jamais en double. */
+/* Barre de réservation sur mobile : après le bouton du haut, avant le calendrier, et jamais en double.
+   Flèche de retour en haut : après un écran de défilement. */
 (() => {
   'use strict';
   const bar = document.querySelector('[data-booking-bar]');
+  const toTop = document.querySelector('[data-to-top]');
   const target = document.querySelector('#reservation');
   const consent = document.querySelector('#audience-consent');
   const buttons = Array.from(document.querySelectorAll('main .button--booking'));
@@ -11,7 +13,9 @@
     queued = false;
     const height = window.innerHeight;
     const onScreen = element => { const box = element.getBoundingClientRect(); return box.bottom > 0 && box.top < height; };
-    bar.hidden = Boolean(consent && !consent.hidden && onScreen(consent))
+    const consentShown = Boolean(consent && !consent.hidden && onScreen(consent));
+    if (toTop) toTop.hidden = consentShown || window.scrollY < height;
+    bar.hidden = consentShown
       || buttons[0].getBoundingClientRect().bottom > 0
       || target.getBoundingClientRect().top < height
       || buttons.some(onScreen);
