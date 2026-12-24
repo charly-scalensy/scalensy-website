@@ -56,11 +56,3 @@ html:not(.js) .price-sim { display:none; }
   .compare-fold > summary { position:relative; min-height:34px; padding-right:46px; display:flex; align-items:center; }
   .compare-fold > summary::after { top:50%; right:0; transform:translateY(-50%); }
 }
-
-/* Tarifs des listes. */
-#tarifs-listes { scroll-margin-top:96px; }
-.list-prices { width:100%; max-width:760px; margin:4px 0 18px; border-collapse:collapse; color:#142631; font-variant-numeric:tabular-nums; }
-.list-prices th, .list-prices td { padding:12px 14px 12px 0; border-bottom:1px solid #dfe5df; font-size:1rem; line-height:1.4; text-align:left; vertical-align:bottom; }
-.list-prices thead th { color:#526772; font-size:.875rem; font-weight:500; }
-.list-prices tbody th { font-weight:500; }
-.list-prices td { font-weight:700; white-space:nowrap; }

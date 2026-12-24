@@ -67,7 +67,7 @@
   }
 })();
 
-/* « Qui fait quoi » replié sur mobile, et liens qui ouvrent le bloc visé. */
+/* « Qui fait quoi » replié sur mobile, et lien qui l'ouvre. */
 (() => {
   'use strict';
   const fold = document.querySelector('.compare-fold');
@@ -76,8 +76,7 @@
   if (fold) { fit(); small.addEventListener('change', fit); }
   const openTarget = hash => {
     if (hash === '#comparatif' && fold) fold.open = true;
-    if (hash === '#tarifs-listes') document.querySelector(hash).open = true;
   };
-  document.querySelectorAll('a[href="#comparatif"], a[href="#tarifs-listes"]').forEach(link => link.addEventListener('click', () => openTarget(link.hash)));
+  document.querySelectorAll('a[href="#comparatif"]').forEach(link => link.addEventListener('click', () => openTarget(link.hash)));
   openTarget(window.location.hash);
 })();
