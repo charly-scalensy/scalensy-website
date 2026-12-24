@@ -108,3 +108,4 @@ body .button.button.button:hover { transform:none; box-shadow:none; }
   .hero-compare-before { padding:24px 0 24px; border-top:1px solid rgba(255,255,255,.18); }
   .hero-compare-after { padding:22px; }
 }
+@media(min-width:981px) { .founder-band h2 span { display:block; } }
