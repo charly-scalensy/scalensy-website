@@ -55,4 +55,44 @@
     actions.hidden = false;
     update();
   });
+
+  /* Films muets en boucle : ils tournent quand ils sont visibles, avec un bouton pause. */
+  document.querySelectorAll('[data-film]').forEach(film => {
+    const video = film.querySelector('video');
+    const toggle = film.querySelector('[data-film-toggle]');
+    const source = video.getAttribute('src');
+    let stopped = reduced, visible = false, loading;
+    video.removeAttribute('controls');
+    video.removeAttribute('src');
+    video.muted = true;
+    const load = () => loading ||= fetch(source)
+      .then(response => { if (!response.ok) throw Error(response.status); return response.blob(); })
+      .then(blob => { video.src = URL.createObjectURL(new Blob([blob], {type: 'video/mp4'})); })
+      .catch(() => { video.src = source; });
+    const update = () => {
+      toggle.setAttribute('aria-label', video.paused ? 'Lancer l’animation' : 'Mettre l’animation en pause');
+      toggle.querySelector('[data-icon-play]').toggleAttribute('hidden', !video.paused);
+      toggle.querySelector('[data-icon-pause]').toggleAttribute('hidden', video.paused);
+    };
+    const play = () => load().then(() => { if (visible && !stopped) return video.play(); }).catch(() => {}).then(update);
+    toggle.addEventListener('click', () => {
+      stopped = !video.paused;
+      if (stopped) video.pause(); else { visible = true; play(); }
+    });
+    ['play', 'pause'].forEach(name => video.addEventListener(name, update));
+    const watch = () => {
+      if (!('IntersectionObserver' in window)) return;
+      new IntersectionObserver((entries, observer) => {
+        if (entries.some(entry => entry.isIntersecting) && !reduced) { load(); observer.disconnect(); }
+      }, {rootMargin: '500px'}).observe(film);
+      new IntersectionObserver(entries => {
+        visible = entries[entries.length - 1].isIntersecting;
+        if (!visible) video.pause(); else if (!stopped) play();
+      }, {threshold: .35}).observe(film);
+    };
+    // Le texte et l'image fixe passent d'abord, la vidéo ensuite.
+    if (document.readyState === 'complete') watch(); else window.addEventListener('load', watch, {once: true});
+    toggle.hidden = false;
+    update();
+  });
 })();

@@ -91,22 +91,32 @@ body .button.button.button:hover { transform:none; box-shadow:none; }
 .hero .hero-example-slot.hero-example-slot strong { letter-spacing:-.01em; }
 #resultats .case-key-result strong { margin-right:4px; }
 
-/* Accueil : la prospection aujourd'hui, puis avec Scalensy. */
-.hero .hero-compare { position:relative; z-index:1; text-align:left; }
-.hero-compare h2 { margin:0; color:inherit; font:600 1.1875rem/1.4 'Instrument Sans',sans-serif; letter-spacing:-.02em; }
-.hero-compare ul { display:grid; gap:12px; margin:14px 0 0; padding:0; list-style:none; font-size:1.0625rem; line-height:1.4; }
-.hero-compare li { display:grid; grid-template-columns:22px minmax(0,1fr); gap:10px; }
-.hero-compare-before { padding:0 28px 26px; color:#fff; }
-.hero-compare-before ul { color:#9fb0b9; }
-.hero-compare-before li::before { content:'–'; }
-.hero-compare-after { padding:26px 28px 28px; border-radius:16px; background:#fff; color:#142631; box-shadow:0 30px 70px rgba(0,0,0,.35); }
-.hero-compare-after ul { font-weight:500; }
-.hero-compare-after li::before { content:'✓'; display:grid; place-items:center; width:22px; height:22px; border-radius:50%; background:#dff0e4; color:#28744c; font-size:.8125rem; font-weight:800; }
 .founder-band .founder-band-copy + .founder-band-copy { margin-top:14px; }
-@media(max-width:1099px) {
-  .hero .hero-compare { max-width:520px; margin-top:32px; }
-  .hero-compare-before { padding:24px 0 24px; border-top:1px solid rgba(255,255,255,.18); }
-  .hero-compare-after { padding:22px; }
-}
 @media(min-width:981px) { .founder-band .founder-line { display:block; } }
 .founder-frame { overflow:hidden; border-radius:16px; }
+
+/* Films muets : le rendez-vous en haut de page, la liste nettoyée dans les offres. */
+.film { position:relative; }
+.film video { display:block; width:100%; height:auto; }
+.film--hero { z-index:1; width:100%; max-width:420px; margin:36px auto 0; }
+.film--hero video { aspect-ratio:4/5; -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent); -webkit-mask-composite:source-in; mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent); mask-composite:intersect; }
+.offer-film { max-width:860px; margin:44px auto 48px; }
+.offer-film h3 { margin:0 0 18px; color:#142631; font:600 1.375rem/1.35 'Instrument Sans',sans-serif; letter-spacing:-.02em; text-align:center; text-wrap:balance; }
+.hero .hero-head .hero-copy { text-wrap:pretty; }
+.film--list video { aspect-ratio:16/9; border-radius:20px; background:#f4f6f1; }
+.film-toggle { position:absolute; right:12px; bottom:12px; display:grid; place-items:center; width:44px; height:44px; padding:0; border:0; border-radius:50%; background:transparent; color:#fff; cursor:pointer; }
+.film-toggle[hidden], .film-toggle svg[hidden] { display:none; }
+.film-toggle::before { content:''; position:absolute; inset:6px; border-radius:50%; background:rgba(7,23,34,.62); }
+.film--hero .film-toggle::before { background:rgba(255,255,255,.14); }
+.film-toggle svg { position:relative; width:13px; height:13px; fill:currentColor; stroke:currentColor; stroke-width:3; stroke-linecap:round; }
+@media(min-width:1100px) {
+  .hero > .container { grid-template-columns:minmax(0,1fr) 400px; gap:48px; }
+  .film--hero { max-width:none; margin:0; }
+}
+@media(max-width:700px) {
+  .offer-film { margin:32px auto 36px; }
+  .offer-film h3 { font-size:1.25rem; }
+  /* Marges de la vidéo rognées pour agrandir les lignes ; le bouton pause passe dessous. */
+  .film--list video { aspect-ratio:3/2; object-fit:cover; border-radius:14px; }
+  .film--list .film-toggle { position:relative; right:auto; bottom:auto; margin:4px 0 0 auto; }
+}
