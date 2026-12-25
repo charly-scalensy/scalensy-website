@@ -1,7 +1,83 @@
-/* Ligne de la méthode liée au défilement et chiffres qui montent. */
+/* Effets liés au défilement, ligne de la méthode et chiffres qui montent. */
 (() => {
   'use strict';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+
+  const moves = [];
+  const clamp = value => Math.min(1, Math.max(0, value));
+
+  // 1. Le haut de page reste presque en place pendant que la suite passe devant.
+  const hero = document.querySelector('.hero');
+  const heroContent = hero && hero.querySelector('.container');
+  if (heroContent) {
+    hero.classList.add('is-scrolled-over');
+    moves.push({area: hero, run: (box, height) => {
+      // Sur téléphone, la carte « Avec Scalensy » serait recouverte avant d'être lue.
+      const past = window.innerWidth < 981 ? 0 : Math.min(box.height, Math.max(0, height - box.bottom));
+      heroContent.style.transform = past ? `translateY(${(past * .6).toFixed(1)}px)` : '';
+    }});
+  }
+
+  // 2. Les mots des titres s'allument au fil du défilement, puis restent allumés.
+  document.querySelectorAll('.section-title, .founder-band h2, .booking-copy h2').forEach(title => {
+    if (title.closest('dialog')) return;
+    const texts = [], words = [], walker = document.createTreeWalker(title, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) texts.push(walker.currentNode);
+    texts.forEach(text => {
+      const parts = document.createDocumentFragment();
+      text.data.split(/([ \n\t]+)/).forEach(part => {
+        if (!part) return;
+        if (/^[ \n\t]+$/.test(part)) { parts.append(' '); return; }
+        const word = document.createElement('span');
+        word.className = 'word'; word.textContent = part;
+        words.push(word); parts.append(word);
+      });
+      text.replaceWith(parts);
+    });
+    let best = -1;
+    moves.push({area: title, run: (box, height) => {
+      const part = clamp((height * .9 - box.top) / (height * .38));
+      if (part <= best) return;
+      best = part;
+      words.forEach((word, index) => { word.style.opacity = (.16 + .84 * clamp(part * (words.length + 1.5) - index)).toFixed(2); });
+    }});
+  });
+
+  // 3. La photo glisse dans son cadre.
+  const frame = document.querySelector('.founder-frame');
+  if (frame) {
+    frame.classList.add('is-moving');
+    moves.push({area: frame, run: (box, height) => frame.style.setProperty('--shift', ((clamp((height - box.top) / (height + box.height)) - .5) * -14).toFixed(2) + '%')});
+  }
+
+  // 4. La vidéo arrive par la gauche, les avis par la droite.
+  document.querySelectorAll('.trust-grid > .trust-card').forEach((card, index) => {
+    const from = (index ? 1 : -1) * (window.innerWidth < 981 ? 26 : 64);
+    let best = -1;
+    moves.push({area: card.parentElement, run: (box, height) => {
+      const top = window.innerWidth < 981 ? card.getBoundingClientRect().top : box.top;
+      const part = clamp((height - top) / (height * .5));
+      if (part <= best) return;
+      best = part;
+      const rest = (1 - part) ** 2;
+      card.style.transform = rest ? `translateX(${(from * rest).toFixed(1)}px)` : '';
+    }});
+  });
+
+  let waiting = false;
+  const play = () => {
+    waiting = false;
+    const height = window.innerHeight;
+    moves.forEach(move => {
+      const box = move.area.getBoundingClientRect();
+      if (box.top < height * 1.2 || move.area === hero) move.run(box, height);
+    });
+  };
+  const ask = () => { if (!waiting) { waiting = true; requestAnimationFrame(play); } };
+  window.addEventListener('scroll', ask, {passive: true});
+  window.addEventListener('resize', ask);
+  // Les titres pas encore atteints partent en gris.
+  moves.forEach(move => { const box = move.area.getBoundingClientRect(); move.run(box, window.innerHeight); });
 
   const path = document.querySelector('.method-path');
   if (path) {

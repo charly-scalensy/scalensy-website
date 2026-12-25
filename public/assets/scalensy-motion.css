@@ -18,4 +18,10 @@
   .method-path.is-live li:last-child::after { display:none; }
 }
 
+/* Effets liés au défilement (voir scalensy-motion.js). Sans le script, tout est à sa place et visible. */
+.hero.is-scrolled-over { overflow:clip; }
+.trust-section { overflow-x:clip; }
+.founder-frame.is-moving img { transform:translateY(var(--shift,0)) scale(1.16); }
+.word { transition:opacity .25s linear; }
+
 @keyframes star-draw { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
