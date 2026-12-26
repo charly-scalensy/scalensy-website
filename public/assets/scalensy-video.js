@@ -60,15 +60,25 @@
   document.querySelectorAll('[data-film]').forEach(film => {
     const video = film.querySelector('video');
     const toggle = film.querySelector('[data-film-toggle]');
-    const source = video.getAttribute('src');
+    const wide = {source: video.getAttribute('src'), poster: video.getAttribute('poster')};
+    const phone = video.dataset.phone && {source: video.dataset.phone + '.mp4', poster: video.dataset.phone + '.jpg'};
+    const narrow = window.matchMedia('(max-width:700px)');
+    let source;
+    const choose = () => { const pick = phone && narrow.matches ? phone : wide; source = pick.source; video.setAttribute('poster', pick.poster); };
     let stopped = reduced, visible = false, loading;
     video.removeAttribute('controls');
     video.removeAttribute('src');
     video.muted = true;
-    const load = () => loading ||= fetch(source)
-      .then(response => { if (!response.ok) throw Error(response.status); return response.blob(); })
-      .then(blob => { video.src = URL.createObjectURL(new Blob([blob], {type: 'video/mp4'})); })
-      .catch(() => { video.src = source; });
+    choose();
+    const load = () => {
+      if (loading) return loading;
+      const wanted = source;
+      const show = url => { if (wanted === source) video.src = url; };
+      return loading = fetch(wanted)
+        .then(response => { if (!response.ok) throw Error(response.status); return response.blob(); })
+        .then(blob => show(URL.createObjectURL(new Blob([blob], {type: 'video/mp4'}))))
+        .catch(() => show(wanted));
+    };
     const update = () => {
       toggle.setAttribute('aria-label', video.paused ? 'Lancer l’animation' : 'Mettre l’animation en pause');
       toggle.querySelector('[data-icon-play]').toggleAttribute('hidden', !video.paused);
@@ -92,6 +102,11 @@
     };
     // Le texte et l'image fixe passent d'abord, la vidéo ensuite.
     if (document.readyState === 'complete') watch(); else window.addEventListener('load', watch, {once: true});
+    // Téléphone tourné ou fenêtre redimensionnée : on passe à l'autre version.
+    if (phone) narrow.addEventListener?.('change', () => {
+      video.pause(); video.removeAttribute('src'); video.load(); loading = null; choose();
+      if (visible && !stopped) play();
+    });
     toggle.hidden = false;
     update();
   });
