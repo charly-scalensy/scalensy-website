@@ -12,8 +12,8 @@
   if (heroContent) {
     hero.classList.add('is-scrolled-over');
     moves.push({area: hero, run: (box, height) => {
-      // Sur téléphone, la carte « Avec Scalensy » serait recouverte avant d'être lue.
-      const past = window.innerWidth < 981 ? 0 : Math.min(box.height, Math.max(0, height - box.bottom));
+      // Sous 1100 px, la vidéo passe sous le texte : elle serait recouverte avant d'être vue.
+      const past = window.innerWidth < 1100 ? 0 : Math.min(box.height, Math.max(0, height - box.bottom));
       heroContent.style.transform = past ? `translateY(${(past * .6).toFixed(1)}px)` : '';
     }});
   }
