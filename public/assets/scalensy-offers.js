@@ -52,18 +52,35 @@
     range.addEventListener('pointerdown', stop);
     range.value = 6;
     show();
+    // Sur mobile, le simulateur est replié ; son titre et le lien « Simuler votre budget » l'ouvrent.
+    const fold = sim.querySelector('.sim-fold');
+    const small = window.matchMedia('(max-width:980px)');
+    let start = null;
+    const setFold = closed => {
+      sim.classList.toggle('is-folded', closed);
+      fold.setAttribute('aria-expanded', String(!closed));
+      if (!closed && start) once(sim, .4, start);
+    };
+    const fit = () => { fold.hidden = !small.matches; setFold(small.matches); };
+    fold.addEventListener('click', () => setFold(!sim.classList.contains('is-folded')));
+    document.querySelectorAll('a[href="#simulateur"]').forEach(link => link.addEventListener('click', () => setFold(false)));
     // Si les animations sont permises, on part de 1. À la première apparition, le curseur avance tout seul de 1 à 6.
     if (!calm) {
       let touched = false;
       range.addEventListener('input', () => { touched = true; }, {once: true});
       range.addEventListener('focus', () => { touched = true; }, {once: true});
-      once(sim, .55, () => {
-        if (touched) return;
+      let played = false;
+      start = () => {
+        if (touched || played || sim.classList.contains('is-folded')) return;
+        played = true;
         demo = setInterval(() => { range.value = Number(range.value) + 1; show(); if (Number(range.value) >= 6) stop(); }, 380);
-      });
+      };
       range.value = 1;
       show();
     }
+    fit();
+    small.addEventListener('change', fit);
+    if (small.matches && window.location.hash === '#simulateur') setFold(false);
   }
 })();
 

@@ -8,12 +8,12 @@
   <script src="/assets/scalensy-video.js?v=films-2" defer></script>
   <script src="/assets/scalensy-booking-bar.js?v=ux-2" defer></script>
   <script src="/assets/scalensy-motion.js?v=motion-8" defer></script>
-  <script src="/assets/scalensy-offers.js?v=offers-3" defer></script>
+  <script src="/assets/scalensy-offers.js?v=offers-4" defer></script>
   <link rel="stylesheet" href="/assets/scalensy-conversion.css?v=premium-2">
   <link rel="stylesheet" href="/assets/scalensy-ux.css?v=cabinets-1">
   <link rel="stylesheet" href="/assets/scalensy-ui.css?v=premium-2">
   <link rel="stylesheet" href="/assets/scalensy-motion.css?v=motion-6">
-  <link rel="stylesheet" href="/assets/scalensy-offers.css?v=offers-4">
+  <link rel="stylesheet" href="/assets/scalensy-offers.css?v=offers-5">
   <link rel="stylesheet" href="/assets/scalensy-video.css?v=premium-2">
   <link rel="stylesheet" href="/assets/scalensy-premium.css?v=premium-12">
   <script type="module" src="/assets/scalensy-bookings.js?v=trust-15"></script>
@@ -1286,6 +1286,7 @@
             <div class="price-sim-grid"><div>
             <p class="offer-tool-top">Rendez-vous qualifiés</p>
             <h3 id="price-sim-title">Simulez votre budget.</h3>
+            <button type="button" class="sim-fold" aria-expanded="true" aria-labelledby="price-sim-title" hidden></button>
             <label class="price-sim-label" for="price-sim-range"><span>Nombre de rendez-vous honorés</span><strong data-sim-count>6</strong></label>
             <input id="price-sim-range" type="range" min="1" max="20" step="1" value="6" autocomplete="off" aria-valuetext="6 rendez-vous, 900 € HT au total">
             <div class="price-sim-tokens" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -1413,6 +1414,16 @@
       <div class="container faq-grid">
         <div><p class="kicker">Questions fréquentes</p><h2 class="section-title">Avant de réserver.</h2><p class="journey-next"><a class="button button--booking" href="#reservation" data-track="cta_diagnostic" data-location="faq">Réserver un échange de 30 min</a></p></div>
         <div class="faq-list">
+          <details>
+            <summary>Combien de rendez-vous peut-on espérer ?</summary>
+            <p>Cela dépend de votre offre, de votre cible et du nombre de décideurs à contacter. On regarde tout cela pendant l’échange de 30 minutes. Si votre marché est trop petit, on vous le dit avant que vous ne payiez quoi que ce soit.</p>
+            <p>À titre de repère, nos missions passées ont généré 5 à 6 rendez-vous par semaine avec l’email et LinkedIn, et 25 par mois en ajoutant des appels ciblés. L’offre Rendez-vous qualifiés utilise uniquement l’email : ces chiffres ne sont donc pas une promesse.</p>
+          </details>
+          <details>
+            <summary>Et si je n’obtiens aucun rendez-vous ?</summary>
+            <p>Vous ne payez aucun rendez-vous. Les 150 € HT ne sont dus que pour un rendez-vous qualifié et honoré, et il n’y a pas d’abonnement Scalensy. Si les réponses ne viennent pas, on revoit la cible et les messages avec vous.</p>
+            <p>Les 499 € HT versés au départ ne sont pas remboursés : ils paient le ciblage, les données, la rédaction et la configuration. Les domaines, les boîtes mail et les logiciels restent aussi à votre charge.</p>
+          </details>
           <details>
             <summary>Est-ce que ça remplace un commercial ?</summary>
             <p>Pour trouver des rendez-vous, oui. Avec l’offre Rendez-vous qualifiés, on contacte et on qualifie les décideurs par email. Pour la vente, non : votre agence mène les rendez-vous, prépare les propositions et conclut.</p>
